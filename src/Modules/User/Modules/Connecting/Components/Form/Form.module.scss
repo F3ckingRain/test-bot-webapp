@@ -1,0 +1,9 @@
+@use "../../../../../../Entry/Styles/Variables";
+
+.form {
+  width: 100%;
+
+  border-radius: 12px;
+
+  background-color: Variables.$deep-space-color;
+}
