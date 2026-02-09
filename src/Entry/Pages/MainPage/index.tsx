@@ -6,7 +6,7 @@ import { BALANCE_PAGE_PATH } from 'Modules/User/Entry/Pages/BalancePage/Path';
 
 /** Главная страница приложения. */
 export function MainPage (): React.JSX.Element {
-    const navigate = useNavigateWithParams();
+    const navigate = useNavigateWithParams();    
 
     // Переход на старницу Личного кабинета.
     useEffect(() => {

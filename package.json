@@ -1,14 +1,13 @@
 {
   "version": "1.0.0",
-  "name": "opengater",
-  "description": "Web Service for VPN connection",
-  "author": "OpenGater",
+  "name": "F3ckingRain-botWebapp",
+  "author": "F3ckingRain",
   "main": "src/Entry/index.tsx",
   "config": {
     "dev": "--config __webpack__/webpack.dev.js",
     "prod": "--config __webpack__/webpack.prod.js"
   },
-  "repository": "https://github.com/morkvk/botfronttg",
+  "repository": "https://github.com/F3ckingRain/test-bot-webapp",
   "engines": {
     "node": "22.x",
     "npm": "10.x"
